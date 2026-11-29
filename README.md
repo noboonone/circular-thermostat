@@ -4,7 +4,7 @@ Carte Lovelace personnalisée pour Home Assistant : un cadran circulaire façon 
 
 Compatible avec **n'importe quelle entité `climate.*`** (testée avec l'intégration **Daikin Onecta**, pompe à chaleur / climatiseur).
 
-> Le dépôt s'appelle `circular-thermostat`, mais le fichier (`better-daikin-thermostat.js`) et le type de carte (`custom:better-daikin-thermostat`) gardent leur nom d'origine : rien à changer dans une installation existante.
+> Fichier `circular-thermostat.js`, type de carte `custom:circular-thermostat`. Le fichier `better-daikin-thermostat.js` et le type `custom:better-daikin-thermostat` des versions antérieures ne sont plus fournis : après mise à jour, il faut changer le type dans les cartes existantes.
 
 ## Aperçu
 
@@ -18,11 +18,11 @@ Compatible avec **n'importe quelle entité `climate.*`** (testée avec l'intégr
 
 ## Installation
 
-1. Copier `better-daikin-thermostat.js` dans le dossier `config/www/` de Home Assistant.
+1. Copier `circular-thermostat.js` dans le dossier `config/www/` de Home Assistant.
 2. Ajouter la ressource dans **Paramètres → Tableaux de bord → Ressources** :
 
    ```
-   URL : /local/better-daikin-thermostat.js
+   URL : /local/circular-thermostat.js
    Type : JavaScript module
    ```
 
@@ -30,7 +30,7 @@ Compatible avec **n'importe quelle entité `climate.*`** (testée avec l'intégr
 
    ```yaml
    resources:
-     - url: /local/better-daikin-thermostat.js
+     - url: /local/circular-thermostat.js
        type: module
    ```
 
@@ -39,7 +39,7 @@ Compatible avec **n'importe quelle entité `climate.*`** (testée avec l'intégr
 ## Configuration
 
 ```yaml
-type: custom:better-daikin-thermostat
+type: custom:circular-thermostat
 entity: climate.salon
 name: Salon          # facultatif, défaut : friendly_name
 show_fan: true       # facultatif, rangée vitesse de ventilation (défaut : false)
