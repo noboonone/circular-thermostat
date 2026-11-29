@@ -1,8 +1,10 @@
-# Better Daikin Thermostat Card
+# Circular Thermostat Card
 
 Carte Lovelace personnalisée pour Home Assistant : un cadran circulaire façon « Better Thermostat UI », avec en plus les **boutons de sélection de mode** (Chauffage, Climatisation, Ventilation, Déshumidification, Auto, Éteint).
 
-Compatible avec **n'importe quelle entité `climate.*`**, notamment l'intégration officielle **Daikin Onecta** (pompe à chaleur / climatiseur).
+Compatible avec **n'importe quelle entité `climate.*`** (testée avec l'intégration **Daikin Onecta**, pompe à chaleur / climatiseur).
+
+> Le dépôt s'appelle `circular-thermostat`, mais le fichier (`better-daikin-thermostat.js`) et le type de carte (`custom:better-daikin-thermostat`) gardent leur nom d'origine : rien à changer dans une installation existante.
 
 ## Aperçu
 
