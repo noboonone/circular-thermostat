@@ -10,6 +10,7 @@ Compatible avec **n'importe quelle entité `climate.*`** (testée avec l'intégr
 
 - Cadran circulaire avec dégradé de couleur selon le mode (chaud / froid / déshumidification / ventilation / auto)
 - Grande température ambiante, consigne réglable par `+` / `-` et par glissement sur le cadran
+- Envoi de la consigne **différé** (2 s par défaut) après la dernière tape sur `+` / `-` : plus une commande par appui
 - Rangée de boutons de mode, limitée aux modes réellement supportés par l'entité
 - Actions en cours (chauffage, refroidissement, dégivrage, préchauffage…) affichées sous la température
 - Clic sur le titre ou l'icône « ⋮ » : ouverture de la fenêtre *more-info* standard
@@ -45,6 +46,8 @@ name: Salon          # facultatif, défaut : friendly_name
 show_fan: true       # facultatif, rangée vitesse de ventilation (défaut : false)
 show_swing: true     # facultatif, rangée oscillation / swing (défaut : false)
 show_preset: true    # facultatif, rangée presets (défaut : false)
+show_glow: true      # facultatif, halo lumineux derrière le cadran (défaut : false)
+send_delay: 2000     # facultatif, délai d'envoi en ms après la dernière tape (défaut : 2000)
 ```
 
 | Option | Type | Défaut | Description |
@@ -54,6 +57,8 @@ show_preset: true    # facultatif, rangée presets (défaut : false)
 | `show_fan` | bool | `false` | Affiche la sélection de vitesse de ventilation (`fan_modes`) |
 | `show_swing` | bool | `false` | Affiche la sélection d'oscillation verticale et horizontale (`swing_modes`, `swing_horizontal_modes`) |
 | `show_preset` | bool | `false` | Affiche la sélection de preset (`preset_modes`) |
+| `show_glow` | bool | `false` | Halo lumineux (radial gradient) derrière le cadran |
+| `send_delay` | number | `2000` | Millisecondes d'attente après la dernière tape +/- avant l'envoi de la consigne (debounce) |
 
 Les contrôles s'adaptent à ce que l'entité expose : si `climate.*` ne déclare pas `FAN_MODE`, `SWING_MODE` ou `PRESET_MODE`, la rangée correspondante n'est pas proposée.
 
